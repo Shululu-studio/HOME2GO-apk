@@ -1,0 +1,189 @@
+<resources>
+    <string name="app_name">Home2Go Mobile</string>
+    <string name="brand_wordmark">HOME2GO</string>
+    <string name="lang_sw_code">SW</string>
+    <string name="lang_en_code">EN</string>
+    <string name="lang_sw_cd">Switch to Swahili</string>
+    <string name="lang_en_cd">Switch to English</string>
+    <string name="cd_home2go_logo">HOME2GO geometric logo</string>
+
+    <!-- 5-Tab Navigation EN -->
+    <string name="en_nav_overview">Overview</string>
+    <string name="en_nav_speed">Speed</string>
+    <string name="en_nav_devices">Devices</string>
+    <string name="en_nav_pairing">Pairing</string>
+    <string name="en_nav_settings">Settings</string>
+
+    <!-- 5-Tab Navigation SW -->
+    <string name="sw_nav_overview">Muhtasari</string>
+    <string name="sw_nav_speed">Kasi</string>
+    <string name="sw_nav_devices">Vifaa</string>
+    <string name="sw_nav_pairing">Kuoanisha</string>
+    <string name="sw_nav_settings">Mipangilio</string>
+
+    <!-- Exact Clean Empty States EN -->
+    <string name="en_not_connected">Not Connected</string>
+    <string name="en_connected_badge">Online</string>
+    <string name="en_waiting_agent">Waiting for Agent</string>
+    <string name="en_no_data">No Data Available</string>
+    <string name="en_not_tested">Not Tested</string>
+    <string name="en_no_devices">No devices reported</string>
+
+    <!-- Exact Clean Empty States SW -->
+    <string name="sw_not_connected">Haijaunganishwa</string>
+    <string name="sw_connected_badge">Mtandaoni</string>
+    <string name="sw_waiting_agent">Inasubiri Agent</string>
+    <string name="sw_no_data">Hakuna Data</string>
+    <string name="sw_not_tested">Haijapimwa</string>
+    <string name="sw_no_devices">Hakuna vifaa vilivyoripotiwa</string>
+
+    <!-- Section Titles & Labels EN -->
+    <string name="en_overview_status_title">Agent Connection Status</string>
+    <string name="en_overview_gauges_title">Throughput Gauges</string>
+    <string name="en_overview_telemetry_title">Link Telemetry</string>
+    <string name="en_speed_title">Network &amp; Speed</string>
+    <string name="en_speed_charts_title">Live Session Charts</string>
+    <string name="en_devices_title">Connected Devices</string>
+    <string name="en_pairing_title">Device Sync &amp; Pairing</string>
+    <string name="en_pairing_node_title">Agent Node Status</string>
+    <string name="en_qr_sync_title">QR Sync Payload</string>
+    <string name="en_qr_sync_hint">Paste pairing payload (home2go://pair?url=...&amp;code=... or JSON) from Windows Agent</string>
+    <string name="en_qr_paste_btn">Paste Sync Payload</string>
+    <string name="en_settings_tunnel_title">Remote Access Tunnel</string>
+    <string name="en_settings_log_title">Session Event Log</string>
+
+    <string name="en_url_label">Windows Agent URL</string>
+    <string name="en_url_placeholder">http://192.168.1.29:5050</string>
+    <string name="en_code_label">6-Digit Pairing Code</string>
+    <string name="en_code_placeholder">000000</string>
+    <string name="en_pair_connect_btn">Pair &amp; Connect</string>
+    <string name="en_connecting_btn">Connecting...</string>
+    <string name="en_clear_pairing_btn">Clear Pairing</string>
+    <string name="en_refresh_btn">Refresh</string>
+    <string name="en_refresh_cd">Refresh Windows Agent status</string>
+    <string name="en_connect_setup_btn">Open Device Pairing</string>
+    <string name="en_run_speed_btn">Run Speed Test</string>
+    <string name="en_testing_speed_btn">Testing...</string>
+    <string name="en_scan_network_btn">Scan Network</string>
+    <string name="en_scanning_network_btn">Scanning...</string>
+    <string name="en_sync_tunnel_btn">Sync Tunnel Status</string>
+    <string name="en_clear_logs_btn">Clear Log</string>
+
+    <string name="en_lbl_agent_state">Agent State</string>
+    <string name="en_lbl_local_ip">Local IP</string>
+    <string name="en_lbl_gateway">Gateway</string>
+    <string name="en_lbl_dns">DNS</string>
+    <string name="en_lbl_last_sync">Last Sync</string>
+    <string name="en_lbl_download">Download</string>
+    <string name="en_lbl_upload">Upload</string>
+    <string name="en_lbl_wifi_signal">Wi-Fi Signal</string>
+    <string name="en_lbl_band">Band</string>
+    <string name="en_lbl_latency">Latency</string>
+    <string name="en_lbl_jitter">Jitter</string>
+    <string name="en_lbl_isp">ISP</string>
+    <string name="en_lbl_server">Server</string>
+    <string name="en_lbl_subnet">Subnet</string>
+    <string name="en_lbl_online_count">Online</string>
+    <string name="en_lbl_paired_count">Paired</string>
+    <string name="en_lbl_node_id">Agent Node ID</string>
+    <string name="en_lbl_pairing_status">Pairing Status</string>
+    <string name="en_lbl_endpoint">Endpoint</string>
+    <string name="en_lbl_tunnel_status">Tunnel Status</string>
+    <string name="en_lbl_relay_host">Relay Host</string>
+    <string name="en_lbl_tunnel_port">Tunnel Port</string>
+    <string name="en_lbl_auto_reconnect">Auto-Reconnect</string>
+    <string name="en_lbl_mac">MAC</string>
+    <string name="en_lbl_ping">Ping</string>
+    <string name="en_role_router">Router</string>
+    <string name="en_role_this_pc">This PC</string>
+    <string name="en_role_lan_device">LAN Device</string>
+    <string name="en_paired_label">Paired</string>
+    <string name="en_unpaired_label">Not Paired</string>
+
+    <string name="en_err_missing_url">Enter a valid Windows Agent URL before connecting.</string>
+    <string name="en_err_invalid_code">Enter a 6-digit numeric pairing code.</string>
+    <string name="en_err_invalid_qr">Clipboard does not contain a valid HOME2GO pairing payload.</string>
+    <string name="en_msg_qr_imported">Pairing payload imported from clipboard.</string>
+    <string name="en_msg_paired_connected">Connected to Windows Agent at %1$s.</string>
+    <string name="en_msg_pairing_cleared">Saved pairing and endpoint cleared.</string>
+    <string name="en_msg_connecting">Contacting %1$s...</string>
+    <string name="en_msg_error_prefix">Connection error: %1$s</string>
+    <string name="en_copy_ip_cd">Copy IP %1$s</string>
+    <string name="en_copied_msg">Copied: %1$s</string>
+    <string name="en_clear_url_cd">Clear URL</string>
+
+    <!-- Section Titles & Labels SW -->
+    <string name="sw_overview_status_title">Hali ya Muunganisho wa Agent</string>
+    <string name="sw_overview_gauges_title">Vipimo vya Kasi</string>
+    <string name="sw_overview_telemetry_title">Telemetri ya Kiungo</string>
+    <string name="sw_speed_title">Mtandao na Kasi</string>
+    <string name="sw_speed_charts_title">Chati za Kikao</string>
+    <string name="sw_devices_title">Vifaa Vilivyounganishwa</string>
+    <string name="sw_pairing_title">Usawazishaji na Kuoanisha</string>
+    <string name="sw_pairing_node_title">Hali ya Agent Node</string>
+    <string name="sw_qr_sync_title">Usawazishaji wa QR</string>
+    <string name="sw_qr_sync_hint">Bandika taarifa ya kuoanisha (home2go://pair?url=...&amp;code=... au JSON) kutoka Windows Agent</string>
+    <string name="sw_qr_paste_btn">Bandika Taarifa ya QR</string>
+    <string name="sw_settings_tunnel_title">Tunnel ya Ufikiaji wa Mbali</string>
+    <string name="sw_settings_log_title">Kumbukumbu ya Matukio</string>
+
+    <string name="sw_url_label">Anwani ya Windows Agent</string>
+    <string name="sw_url_placeholder">http://192.168.1.29:5050</string>
+    <string name="sw_code_label">Msimbo wa Kuoanisha (Nambari 6)</string>
+    <string name="sw_code_placeholder">000000</string>
+    <string name="sw_pair_connect_btn">Oanisha na Unganisha</string>
+    <string name="sw_connecting_btn">Inaunganisha...</string>
+    <string name="sw_clear_pairing_btn">Futa Kuoanisha</string>
+    <string name="sw_refresh_btn">Onyesha Upya</string>
+    <string name="sw_refresh_cd">Onyesha upya hali ya Windows Agent</string>
+    <string name="sw_connect_setup_btn">Fungua Kuoanisha Kifaa</string>
+    <string name="sw_run_speed_btn">Pima Kasi</string>
+    <string name="sw_testing_speed_btn">Inapima...</string>
+    <string name="sw_scan_network_btn">Changanua Mtandao</string>
+    <string name="sw_scanning_network_btn">Inachanganua...</string>
+    <string name="sw_sync_tunnel_btn">Sawazisha Hali ya Tunnel</string>
+    <string name="sw_clear_logs_btn">Futa Kumbukumbu</string>
+
+    <string name="sw_lbl_agent_state">Hali ya Agent</string>
+    <string name="sw_lbl_local_ip">IP ya Ndani</string>
+    <string name="sw_lbl_gateway">Gateway</string>
+    <string name="sw_lbl_dns">DNS</string>
+    <string name="sw_lbl_last_sync">Usawazishaji wa Mwisho</string>
+    <string name="sw_lbl_download">Kupakua</string>
+    <string name="sw_lbl_upload">Kupakia</string>
+    <string name="sw_lbl_wifi_signal">Ishara ya Wi-Fi</string>
+    <string name="sw_lbl_band">Bendi</string>
+    <string name="sw_lbl_latency">Latency</string>
+    <string name="sw_lbl_jitter">Jitter</string>
+    <string name="sw_lbl_isp">ISP</string>
+    <string name="sw_lbl_server">Seva</string>
+    <string name="sw_lbl_subnet">Subnet</string>
+    <string name="sw_lbl_online_count">Mtandaoni</string>
+    <string name="sw_lbl_paired_count">Zilizooanishwa</string>
+    <string name="sw_lbl_node_id">Agent Node ID</string>
+    <string name="sw_lbl_pairing_status">Hali ya Kuoanisha</string>
+    <string name="sw_lbl_endpoint">Anwani</string>
+    <string name="sw_lbl_tunnel_status">Hali ya Tunnel</string>
+    <string name="sw_lbl_relay_host">Relay Host</string>
+    <string name="sw_lbl_tunnel_port">Tunnel Port</string>
+    <string name="sw_lbl_auto_reconnect">Unganisha Upya Kiotomatiki</string>
+    <string name="sw_lbl_mac">MAC</string>
+    <string name="sw_lbl_ping">Ping</string>
+    <string name="sw_role_router">Router</string>
+    <string name="sw_role_this_pc">PC Hii</string>
+    <string name="sw_role_lan_device">Kifaa cha LAN</string>
+    <string name="sw_paired_label">Imeoanishwa</string>
+    <string name="sw_unpaired_label">Haijaoanishwa</string>
+
+    <string name="sw_err_missing_url">Weka anwani sahihi ya Windows Agent kabla ya kuunganisha.</string>
+    <string name="sw_err_invalid_code">Weka msimbo wa tarakimu 6.</string>
+    <string name="sw_err_invalid_qr">Hakuna taarifa sahihi ya HOME2GO kwenye clipboard.</string>
+    <string name="sw_msg_qr_imported">Taarifa ya kuoanisha imeingizwa kutoka clipboard.</string>
+    <string name="sw_msg_paired_connected">Imeunganishwa na Windows Agent kwenye %1$s.</string>
+    <string name="sw_msg_pairing_cleared">Kuoanisha na anwani iliyohifadhiwa vimefutwa.</string>
+    <string name="sw_msg_connecting">Inawasiliana na %1$s...</string>
+    <string name="sw_msg_error_prefix">Hitilafu ya muunganisho: %1$s</string>
+    <string name="sw_copy_ip_cd">Nakili IP %1$s</string>
+    <string name="sw_copied_msg">Imenakiliwa: %1$s</string>
+    <string name="sw_clear_url_cd">Futa anwani</string>
+</resources>

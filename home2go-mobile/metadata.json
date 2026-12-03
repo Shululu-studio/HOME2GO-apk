@@ -1,0 +1,6 @@
+{
+  "name": "Home2Go Mobile",
+  "description": "Bilingual Swahili/English LAN network monitor and Home2Go PC Agent companion app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
