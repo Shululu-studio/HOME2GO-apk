@@ -30,11 +30,14 @@ jobs:
           PROJECT_DIR=$(dirname "$GRADLEW_PATH")
           echo "dir=$PROJECT_DIR" >> $GITHUB_OUTPUT
 
-      - name: Ensure .env.example exists
+      - name: Ensure .env.example and debug.keystore exist
         working-directory: ${{ steps.find_dir.outputs.dir }}
         run: |
           if [ ! -f .env.example ]; then
             echo "APP_NAME=HOME2GO" > .env.example
+          fi
+          if [ ! -f debug.keystore ]; then
+            keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
           fi
 
       - name: Setup Gradle
