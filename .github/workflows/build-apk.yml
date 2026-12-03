@@ -30,6 +30,13 @@ jobs:
           PROJECT_DIR=$(dirname "$GRADLEW_PATH")
           echo "dir=$PROJECT_DIR" >> $GITHUB_OUTPUT
 
+      - name: Ensure .env.example exists
+        working-directory: ${{ steps.find_dir.outputs.dir }}
+        run: |
+          if [ ! -f .env.example ]; then
+            echo "APP_NAME=HOME2GO" > .env.example
+          fi
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v3
 
